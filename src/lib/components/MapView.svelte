@@ -15,7 +15,7 @@
   let map;
   let chartLayer;
   let activeChartInstances = [];
-  let selectedCityName = $state("");
+  let selectedCityName = $state("Santa Catarina");
   let selectedLevels = $state([...NIVEIS]);
   let selectedAges = $state([...IDADES]);
 

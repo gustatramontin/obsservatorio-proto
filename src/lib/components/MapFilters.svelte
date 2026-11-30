@@ -47,7 +47,7 @@
       <div class="filter-group">
         <label class="group-title" for="city-filter">Município</label>
         <select id="city-filter" value={selectedCity} onchange={handleCityChange}>
-          <option value="">Nenhuma (Por procimidade)</option>
+          <!-- <option value="">Nenhuma (Por procimidade)</option> -->
           <option value="Santa Catarina">Todas as cidades (Santa Catarina)</option>
           {#each cities as city (city.name)}
             <option value={city.name}>{city.name}</option>
