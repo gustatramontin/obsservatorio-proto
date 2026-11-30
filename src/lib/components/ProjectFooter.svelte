@@ -31,7 +31,10 @@
       <dl class="credits-list">
         <div>
           <dt>Coordenação</dt>
-          <dd>Jamile Delagnelo Fagundes da Silva — IFC Campus Blumenau</dd>
+          <dd>Jamile Delagnelo Fagundes da Silva — IFC Campus Blumenau <br>
+            Daniel Godinho Berger - Forum Estadual da EJA SC
+
+          </dd>
         </div>
         <div>
           <dt>Coordenação adjunta</dt>
@@ -44,7 +47,6 @@
             Marcos Bohrer — IFC Campus Brusque<br />
             Rita de Cassia da Silveira Cordeiro — IFC Campus Blumenau<br />
             Suely Aparecida de Jesus Montibeller — IFC Campus Blumenau<br>
-            Daniel Godino Berger - Forum Estadual da EJA SC
           </dd>
         </div>
         <div>
