@@ -47,6 +47,7 @@
             Marcos Bohrer — IFC Campus Brusque<br />
             Rita de Cassia da Silveira Cordeiro — IFC Campus Blumenau<br />
             Suely Aparecida de Jesus Montibeller — IFC Campus Blumenau<br>
+            Maysa Eichner da Silva Bazana — IFC Campus Blumenau<br>
           </dd>
         </div>
         <div>
